@@ -1,0 +1,65 @@
+{
+  "quizTitle": "Geografi – blandade frågor",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Vilket land är störst till ytan?",
+      "options": [
+        "Kanada",
+        "USA",
+        "Kina",
+        "Ryssland"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ryssland är världens största land till ytan."
+    },
+    {
+      "id": 2,
+      "question": "Vilken flod är längst i världen?",
+      "options": [
+        "Amazonas",
+        "Nilen",
+        "Yangtze",
+        "Mississippi"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nilen räknas traditionellt som världens längsta flod."
+    },
+    {
+      "id": 3,
+      "question": "Vilken världsdel har flest invånare?",
+      "options": [
+        "Afrika",
+        "Europa",
+        "Asien",
+        "Nordamerika"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Asien har över hälften av världens befolkning."
+    },
+    {
+      "id": 4,
+      "question": "Vad heter Sveriges högsta berg?",
+      "options": [
+        "Kebnekaise",
+        "Sarektjåkkå",
+        "Helagsfjället",
+        "Åreskutan"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Kebnekaise är Sveriges högsta berg."
+    },
+    {
+      "id": 5,
+      "question": "Vilket hav ligger mellan Afrika och Europa?",
+      "options": [
+        "Svarta havet",
+        "Röda havet",
+        "Medelhavet",
+        "Arabiska havet"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Medelhavet ligger mellan Europa, Afrika och Asien."
+    }
+  ]
+}
