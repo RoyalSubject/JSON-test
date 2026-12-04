@@ -10,7 +10,7 @@
         "Kina",
         "Ryssland"
       ],
-      "correctAnswer": 3,
+      "correctAnswer": 4,
       "explanation": "Ryssland är världens största land till ytan."
     },
     {
@@ -22,7 +22,7 @@
         "Yangtze",
         "Mississippi"
       ],
-      "correctAnswer": 1,
+      "correctAnswer": 2,
       "explanation": "Nilen räknas traditionellt som världens längsta flod."
     },
     {
@@ -34,7 +34,7 @@
         "Asien",
         "Nordamerika"
       ],
-      "correctAnswer": 2,
+      "correctAnswer": 3,
       "explanation": "Asien har över hälften av världens befolkning."
     },
     {
@@ -46,7 +46,7 @@
         "Helagsfjället",
         "Åreskutan"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Kebnekaise är Sveriges högsta berg."
     },
     {
@@ -58,7 +58,7 @@
         "Medelhavet",
         "Arabiska havet"
       ],
-      "correctAnswer": 2,
+      "correctAnswer": 3,
       "explanation": "Medelhavet ligger mellan Europa, Afrika och Asien."
     }
   ]
